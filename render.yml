@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: onlyoffice-doc-server
+    env: docker
+    plan: free # use free tier
+    dockerfilePath: ./Dockerfile
+    autoDeploy: false
